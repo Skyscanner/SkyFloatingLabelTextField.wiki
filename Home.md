@@ -3,7 +3,7 @@ Welcome to the SkyWatermarkedTextField wiki!
 ###Steps to Open Source
 
 ####Phase 1 - Basic version
-1. Code complete :)
+- Code complete :)
 - Only essential classes & functions are public, everything else private
 - Create podfile & add to Cocoapods
 - Create example project exercising the component with all modifications
