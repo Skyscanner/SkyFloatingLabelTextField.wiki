@@ -10,6 +10,8 @@ Welcome to the SkyWatermarkedTextField wiki!
 - Add basic documentation based on this example
 - Add trivial / basic unit tests
 - Proxy UItextField delegate methods (make sure they're all relayed correctly)
+- Improve naming (e.g. rename deselected title)
+- Public classes & methods to have Swift inline documentation
 
 ####Phase 2 - Ready for release
 - Use component in TripGun instead of the old one (via podfile)
