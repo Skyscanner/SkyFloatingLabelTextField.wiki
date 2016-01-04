@@ -19,6 +19,8 @@ Welcome to the SkyWatermarkedTextField wiki!
   - "Showcase" example
   - "Basic" example
   - Programmatically creating text fields
+  - Custom textbox & line
+  - Animated highlited
 
 ####Phase 2 - Ready for release
 - Use component in TripGun instead of the old one (via podfile)
