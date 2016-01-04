@@ -12,8 +12,13 @@ Welcome to the SkyWatermarkedTextField wiki!
 - Proxy UItextField delegate methods (make sure they're all relayed correctly)
 - Improve naming (e.g. rename deselected title)
 - Public classes & methods to have Swift inline documentation
-- Naming? Float label?
+- **Done** SkyNaming? Float label?: 
+  - it will be SkyFloatingLabelTextField
 - Rename tooltipVisible to a better name?
+- Examples
+  - "Showcase" example
+  - "Basic" example
+  - Programmatically creating text fields
 
 ####Phase 2 - Ready for release
 - Use component in TripGun instead of the old one (via podfile)
