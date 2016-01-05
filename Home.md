@@ -21,6 +21,7 @@ Welcome to the SkyWatermarkedTextField wiki!
   - Programmatically creating text fields
   - Custom textbox & line
   - Animated highlited
+  - Use a swift pod in TripGun
 
 ####Phase 2 - Ready for release
 - Use component in TripGun instead of the old one (via podfile)
